@@ -101,12 +101,23 @@ main,.footer{position:relative;z-index:2;}
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:150px 0 110px;}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;}
 .hero-main{min-width:0;}
-.eyebrow{
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;}
+.eyebrow,.badge-loc{
   display:inline-flex;align-items:center;gap:9px;
-  font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--purple-soft);
-  padding:7px 15px;border:1px solid rgba(168,85,247,.28);border-radius:999px;
-  background:rgba(168,85,247,.07);margin-bottom:30px;
+  font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;
+  padding:7px 15px;border-radius:999px;
 }
+.eyebrow{
+  color:var(--purple-soft);
+  border:1px solid rgba(168,85,247,.28);
+  background:rgba(168,85,247,.07);
+}
+.badge-loc{
+  color:var(--muted);
+  border:1px solid var(--stroke);
+  background:var(--surface);
+}
+.badge-loc svg{width:14px;height:14px;fill:var(--purple);flex:none;}
 .eyebrow::before{
   content:"";width:6px;height:6px;border-radius:50%;background:#4ade80;
   box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2.4s infinite;
