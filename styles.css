@@ -91,6 +91,7 @@ main,.footer{position:relative;z-index:2;}
 .nav-links a:hover{color:var(--text);}
 .nav-links a:hover::after{width:100%;}
 .nav-cta{
+  display:inline-flex;align-items:center;gap:8px;
   font-size:.86rem;padding:9px 18px;border-radius:999px;
   border:1px solid var(--stroke);color:var(--muted);
   transition:all .3s var(--ease);
