@@ -168,7 +168,7 @@ main,.footer{position:relative;z-index:2;}
 .col-head{position:sticky;top:120px;}
 .col-body p{color:var(--muted);max-width:56ch;}
 
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:42px;}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:42px;}
 .skill-group h3{
   font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;
   color:var(--dim);margin-bottom:13px;font-weight:500;font-family:"Inter",sans-serif;
@@ -197,6 +197,12 @@ main,.footer{position:relative;z-index:2;}
 .tl-body h3{font-size:1.25rem;font-weight:600;margin-bottom:5px;}
 .tl-org{color:var(--purple-soft);font-size:.95rem;margin-bottom:12px;}
 .tl-body p{color:var(--muted);font-size:.96rem;max-width:60ch;}
+.tl-body p.tl-org a{color:inherit;}
+.tl-body p.tl-org a:hover{text-decoration:underline;}
+.tl-role{font-size:.95rem;font-weight:600;margin:22px 0 8px;color:var(--text,inherit);}
+.tl-points{list-style:disc;padding-left:18px;margin-top:10px;display:flex;flex-direction:column;gap:8px;color:var(--muted);font-size:.94rem;max-width:68ch;}
+.tl-points strong{color:inherit;font-weight:600;}
+.card-date{font-size:.82rem;color:var(--dim);margin-bottom:8px;}
 .tl-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
 .tl-tags li{
   font-size:.78rem;padding:5px 12px;border-radius:999px;
